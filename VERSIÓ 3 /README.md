@@ -147,3 +147,4 @@ void loop() {}
 
 ## VÍDEO
 Aquí us adjuntem el nostre vídeo de la VERSIÓ 3:
+https://drive.google.com/file/d/1sVoawB4cginyh86RxwJZWZGkDgwW3OxT/view?usp=drivesdk
