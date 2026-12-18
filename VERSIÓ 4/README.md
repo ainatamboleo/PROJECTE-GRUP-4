@@ -1,1 +1,5 @@
-
+# VERISÓ 4 GRUP 4
+Us presentem la nostra versió 4 del projecte. En aquesta versió hem incorporat 11 funcions noves respecte a les que hi havia implementades a la versió 3. A part, hem corregit els errors detectats en la versió 3 i l'hem millorat notablement. En aquesta presentació de la versió 4 del projecte us explicarem cada millora implementeda i la seva funció dins dels diferents subsistemes del satèl·lit. A més a més, en aquest repositori s'ha poden trobar els codis unitaris de cada subsistema, una presentació del nostre grup i el vídeo definitiu per presentar el nostre projecte. També, dins d'aquesta carpeta s'hi poden trobar els codis definitius, tant de l'Arduino satèl·lit, com de l'Arduino Terra, i el codi en Python.
+# ADJUNTAR FOTO DE GRUP
+## Capsa Negra en el satèl·lit (Buffer offline operatiu) 
+Aquest subsistema es basa en l'emmagatzematge i recopil·lació de dades quan es perd la connexió entre l'Arduino satèl·lit (és a dir quan es deixen d'enviar confirmacions OK durant més de 5 segons). Quan això succeeix, el satèl·lit entra automàticamnt en mode Capsa Negra.
