@@ -1,4 +1,3 @@
-// Guardar como: test_caja_negra.ino
 unsigned long ultimoOk = 0;
 bool cajaNegra = false;
 float bufferTemp[10];
