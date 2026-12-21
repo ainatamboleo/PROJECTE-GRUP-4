@@ -36,7 +36,6 @@ En primer lloc hem establert una pantalla d'accés principal on pots Iniciar Ses
 En aquesta última millora hem incorporat que tots els comandos, observacions, inici de sessions,..., és a dir totes les modificacions que fem surtin reflexdes en l'excel. A part, dins la interfaz també podem trobar el botó de Eventos, en el qual hi apareixien totes les modificacions que hi fem i, a més a més, els podem filtrar com a tipus d'event (observació, comando,...); per data i hora i podem Limpiar Consola, el que farà que despareguin tots.
 ⋆｡°✩ ───────── ✩°｡⋆
 ## ÚS DE LA IA
-
 ### VERSIÓ 1
 En aquesta versió vam utilitzar la IA simplement per resoldre alguns dubtes, sobretot teòrics, sobre certs conceptes que van apareixer que no teniem molt clars o que no haviem escoltat mai. Com els passos a seguir eren relativament fàcils, no vam necessistar que resolgués o ajudés a millorar els elements que anavem implementant, i per tant, no l'hi vam fer molt d'ús.
 
