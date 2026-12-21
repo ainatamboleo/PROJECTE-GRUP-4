@@ -1,4 +1,4 @@
-```C
+´´´C
 const int pinTrig = 3;
 const int pinEcho = 4;
 const int pinMotor = 6;
@@ -37,4 +37,4 @@ void loop() {
   if (posGrados >= 180 || posGrados <= 0) paso = -paso;
   delay(500);
 }
-```
+´´´
