@@ -1,4 +1,3 @@
-// Guardar como: test_leds_tierra.ino
 const int leds[] = {13, 8, 7, 9}; // Verde, Blanco (DHT), Azul (Com), Amarillo (Dist)
 
 void setup() {
