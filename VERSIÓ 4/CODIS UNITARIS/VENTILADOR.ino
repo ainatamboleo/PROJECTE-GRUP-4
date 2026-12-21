@@ -1,4 +1,3 @@
-// Guardar como: test_ventilador.ino
 const int pinVentilador = 7;
 const int pinFeedbackVentilador = 8;
 
