@@ -1,4 +1,3 @@
-// Guardar como: test_com_satelite.ino
 #include <SoftwareSerial.h>
 SoftwareSerial link(10, 11); // RX, TX
 unsigned long tEnvio = 0;
