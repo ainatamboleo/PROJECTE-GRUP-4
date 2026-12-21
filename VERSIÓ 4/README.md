@@ -45,3 +45,8 @@ Tot i que bona part del codi es basa en el que s'ha vist a classe i en la guia d
 En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les altres, ja que hem hagut de fer servir eines més complexes i, sobretot en certes millores ens ha fet falta més per detectar errors que per una altra cosa. Malgrat que els codis unitaris ens hagis ajudat a l'hora de saber quin era l'element que estava fallant, a vegades, hem hagut d'utilitzar Gemini perquè ens indiqués exactament en què ens haviem de fixar per arreglar-ho, ja que el codi de Python començava a superar les dos-mil línies i era difícil ubicar-nos. Tot i això, en l'àmbit creatiu hem estat més independents, ja que les millores les hem extret o bé d'idees que sortien per la classe o bé pel nostre propi interés.
 
 ## PROTOCOL D'APLICACIÓ
+| COMANDO | FUNCIÓ | EXEMPLE I EXPLICACIÓ |
+|-----------|-----------|------------|
+|  | 1 | Placa principal |
+| LED | 2 | Indicadors lluminosos |
+| Resistència | 2 | 220 ohms |
