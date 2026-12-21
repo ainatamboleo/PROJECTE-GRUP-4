@@ -45,8 +45,24 @@ Tot i que bona part del codi es basa en el que s'ha vist a classe i en la guia d
 En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les altres, ja que hem hagut de fer servir eines més complexes i, sobretot en certes millores ens ha fet falta més per detectar errors que per una altra cosa. Malgrat que els codis unitaris ens hagis ajudat a l'hora de saber quin era l'element que estava fallant, a vegades, hem hagut d'utilitzar Gemini perquè ens indiqués exactament en què ens haviem de fixar per arreglar-ho, ja que el codi de Python començava a superar les dos-mil línies i era difícil ubicar-nos. Tot i això, en l'àmbit creatiu hem estat més independents, ja que les millores les hem extret o bé d'idees que sortien per la classe o bé pel nostre propi interés.
 
 ## PROTOCOL D'APLICACIÓ
-| COMANDO | FUNCIÓ | EXEMPLE I EXPLICACIÓ |
+| COMANDO | FUNCIÓ | EXEMPLE |
 |-----------|-----------|------------|
-|  | 1 | Placa principal |
-| LED | 2 | Indicadors lluminosos |
-| Resistència | 2 | 220 ohms |
+| 1:IntervalTH | Canvia l'interval en el que s'envien dades de T i H | 1:1000[ms] |
+| 2:AngleRadar | Fixa l'angle del radar | 2:90[º] |
+| 3:1 = Iniciar | Posa en marxa cada element de la interfaz |  |
+| 3:2 = Parar | Paralitza cada element de la interfaz |  |
+| 3:3 = Reanudar | Reanuda cada element de la interfaz |  |
+| 4:0 | Paralitza la recepció de dades del radar |  |
+| 4:1 | Reanuda la recepció de dades del radar |  |
+| 5: | ? |  |
+| 6: | ? |  |
+| 7:X:Y:Z | Canviem les coordenades de la posició orbital | 7:20:35:45[?] |
+| 8:0 | Paralitza la recepció de dades del sensor de T i H |  |
+| 8:1 | Reanuda la recepció de dades del sensor de T i H |  |
+| 9: | HeartBeat |  |
+| 10:0 | Ordenem que la mitjana de les dades de T i H s'efectui des de Terra |  |
+| 10:1 | Ordenem que la mitjana de les dades de T i H s'efectui des del satèl·lit |  |
+| 11:0 | Apaguem el ventilador manualment |  |
+| 11:1 | Encenem el ventilador manualment |  |
+| 12: | ? |  |
+| 13: | ? |  |
