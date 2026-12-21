@@ -70,3 +70,5 @@ En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les
 | 10 : 1 | Ordenem que la mitjana de les dades de T i H s'efectui des del satèl·lit |  |
 | 11 : 0 | Apaguem el ventilador manualment |  |
 | 11 : 1 | Encenem el ventilador manualment |  |
+
+## VÍDEO FINAL
