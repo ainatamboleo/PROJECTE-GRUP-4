@@ -59,9 +59,10 @@ En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les
 | 3 : 3 = Reanudar | Reanuda cada element de la interfaz |  |
 | 4 : 0 | Paralitza la recepció de dades del radar |  |
 | 4 : 1 | Reanuda la recepció de dades del radar |  |
-| 5 : | ? |  |
-| 6 : | ? |  |
-| 7 : X : Y : Z | Canviem les coordenades de la posició orbital | 7 : 20 : 35 : 45 [?] |
+| 5 : IntervalDist| Canvia l'interval en el que s'envien dades de distància | 5 : 1000 [ms] |
+| 6 : 0 | Pausar l'òrbita dins la gràfica de la Terra |  |
+| 6 : 1 | Reanudar l'òrbita dins la gràfica de la Terra |  |
+| 7 : PeríodeÒrbita | Canviem el període de la nostra òrbita | 7 : 1000 [ms] |
 | 8 : 0 | Paralitza la recepció de dades del sensor de T i H |  |
 | 8 : 1 | Reanuda la recepció de dades del sensor de T i H |  |
 | 9 : | HeartBeat |  |
@@ -69,5 +70,3 @@ En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les
 | 10 : 1 | Ordenem que la mitjana de les dades de T i H s'efectui des del satèl·lit |  |
 | 11 : 0 | Apaguem el ventilador manualment |  |
 | 11 : 1 | Encenem el ventilador manualment |  |
-| 12 : | ? |  |
-| 13 : | ? |  |
