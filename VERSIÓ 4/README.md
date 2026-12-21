@@ -47,22 +47,22 @@ En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les
 ## PROTOCOL D'APLICACIÓ
 | COMANDO | FUNCIÓ | EXEMPLE |
 |-----------|-----------|------------|
-| 1:IntervalTH | Canvia l'interval en el que s'envien dades de T i H | 1:1000[ms] |
-| 2:AngleRadar | Fixa l'angle del radar | 2:90[º] |
-| 3:1 = Iniciar | Posa en marxa cada element de la interfaz |  |
-| 3:2 = Parar | Paralitza cada element de la interfaz |  |
-| 3:3 = Reanudar | Reanuda cada element de la interfaz |  |
-| 4:0 | Paralitza la recepció de dades del radar |  |
-| 4:1 | Reanuda la recepció de dades del radar |  |
-| 5: | ? |  |
-| 6: | ? |  |
-| 7:X:Y:Z | Canviem les coordenades de la posició orbital | 7:20:35:45[?] |
-| 8:0 | Paralitza la recepció de dades del sensor de T i H |  |
-| 8:1 | Reanuda la recepció de dades del sensor de T i H |  |
-| 9: | HeartBeat |  |
-| 10:0 | Ordenem que la mitjana de les dades de T i H s'efectui des de Terra |  |
-| 10:1 | Ordenem que la mitjana de les dades de T i H s'efectui des del satèl·lit |  |
-| 11:0 | Apaguem el ventilador manualment |  |
-| 11:1 | Encenem el ventilador manualment |  |
-| 12: | ? |  |
-| 13: | ? |  |
+| 1 : IntervalTH | Canvia l'interval en el que s'envien dades de T i H | 1 : 1000 [ms] |
+| 2 : AngleRadar | Fixa l'angle del radar | 2 : 90 [º] |
+| 3 : 1 = Iniciar | Posa en marxa cada element de la interfaz |  |
+| 3 : 2 = Parar | Paralitza cada element de la interfaz |  |
+| 3 : 3 = Reanudar | Reanuda cada element de la interfaz |  |
+| 4 : 0 | Paralitza la recepció de dades del radar |  |
+| 4 : 1 | Reanuda la recepció de dades del radar |  |
+| 5 : | ? |  |
+| 6 : | ? |  |
+| 7 : X : Y : Z | Canviem les coordenades de la posició orbital | 7 : 20 : 35 : 45 [?] |
+| 8 : 0 | Paralitza la recepció de dades del sensor de T i H |  |
+| 8 : 1 | Reanuda la recepció de dades del sensor de T i H |  |
+| 9 : | HeartBeat |  |
+| 10 : 0 | Ordenem que la mitjana de les dades de T i H s'efectui des de Terra |  |
+| 10 : 1 | Ordenem que la mitjana de les dades de T i H s'efectui des del satèl·lit |  |
+| 11 : 0 | Apaguem el ventilador manualment |  |
+| 11 : 1 | Encenem el ventilador manualment |  |
+| 12 : | ? |  |
+| 13 : | ? |  |
