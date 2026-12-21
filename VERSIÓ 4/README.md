@@ -1,4 +1,5 @@
 # VERSIÓ 4 GRUP 4
+<br> ⋆｡°✩ ───────── ✩°｡⋆
 Us presentem la nostra versió 4 del projecte. En aquesta versió hem incorporat 11 funcions noves respecte a les que hi havia implementades a la versió 3. A part, hem corregit els errors detectats en la versió 3 i l'hem millorat notablement. En aquesta presentació de la versió 4 del projecte us explicarem cada millora implementeda i la seva funció dins dels diferents subsistemes del satèl·lit. A més a més, en aquest repositori s'ha poden trobar els codis unitaris de cada subsistema, una presentació del nostre grup i el vídeo definitiu per presentar el nostre projecte. També, dins d'aquesta carpeta s'hi poden trobar els codis definitius, tant de l'Arduino satèl·lit, com de l'Arduino Terra, i el codi en Python.
 <br> ⋆｡°✩ ───────── ✩°｡⋆
 ## MILLORES
@@ -34,7 +35,7 @@ En primer lloc hem establert una pantalla d'accés principal on pots Iniciar Ses
 
 ### Registre d'events vinculats a Excel
 En aquesta última millora hem incorporat que tots els comandos, observacions, inici de sessions,..., és a dir totes les modificacions que fem surtin reflexdes en l'excel. A part, dins la interfaz també podem trobar el botó de Eventos, en el qual hi apareixien totes les modificacions que hi fem i, a més a més, els podem filtrar com a tipus d'event (observació, comando,...); per data i hora i podem Limpiar Consola, el que farà que despareguin tots.
-⋆｡°✩ ───────── ✩°｡⋆
+<br> ✦ ─────────────── ✦
 ## ÚS DE LA IA
 ### VERSIÓ 1
 En aquesta versió vam utilitzar la IA simplement per resoldre alguns dubtes, sobretot teòrics, sobre certs conceptes que van apareixer que no teniem molt clars o que no haviem escoltat mai. Com els passos a seguir eren relativament fàcils, no vam necessistar que resolgués o ajudés a millorar els elements que anavem implementant, i per tant, no l'hi vam fer molt d'ús.
@@ -47,7 +48,7 @@ Tot i que bona part del codi es basa en el que s'ha vist a classe i en la guia d
 
 ### VERSIÓ 4
 En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les altres, ja que hem hagut de fer servir eines més complexes i, sobretot en certes millores ens ha fet falta més per detectar errors que per una altra cosa. Malgrat que els codis unitaris ens hagis ajudat a l'hora de saber quin era l'element que estava fallant, a vegades, hem hagut d'utilitzar Gemini perquè ens indiqués exactament en què ens haviem de fixar per arreglar-ho, ja que el codi de Python començava a superar les dos-mil línies i era difícil ubicar-nos. Tot i això, en l'àmbit creatiu hem estat més independents, ja que les millores les hem extret o bé d'idees que sortien per la classe o bé pel nostre propi interés.
-
+<br> ✦ ─────────────── ✦
 ## PROTOCOL D'APLICACIÓ
 | COMANDO | FUNCIÓ | EXEMPLE |
 |-----------|-----------|------------|
