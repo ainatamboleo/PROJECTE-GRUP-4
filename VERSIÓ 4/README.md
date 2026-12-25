@@ -73,3 +73,4 @@ En aquesta versió, la final, del nostre projecte, hem usat més la IA que a les
 | 11 : 1 | Encenem el ventilador manualment |  |
 
 ## VÍDEO FINAL
+https://drive.google.com/file/d/1FiP-GNqN35B9hqLDIfacMBhRJjz5lzRL/view?usp=drivesdk
